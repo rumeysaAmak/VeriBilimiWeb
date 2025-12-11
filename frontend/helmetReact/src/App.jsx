@@ -1,9 +1,10 @@
+import HelmetDetection from "./components/HelmetDetection";
 import HelmetVideo from "./HelmetVideo";
 
 function App() {
   return (
     <div>
-      <HelmetVideo />
+      <HelmetDetection />
     </div>
   );
 }
